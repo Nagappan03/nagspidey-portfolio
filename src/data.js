@@ -175,7 +175,6 @@ export const stropdeck = {
     'Flashcards with beginner to advanced levels',
     'Plain-words mode for new topics',
     'Topic quizzes and saved cards',
-    'Interactive visuals for the maths behind AI',
     'Streaks, badges and progress synced to your account',
     'New topics delivered without an app update',
   ],
