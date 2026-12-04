@@ -46,10 +46,12 @@ export default function Stropdeck() {
               Get it on Google Play
             </a>
             <a
-              href="/stropdeck/"
+              href={stropdeck.siteUrl}
+              target="_blank"
+              rel="noreferrer"
               className="inline-flex items-center gap-1.5 font-mono text-sm uppercase tracking-wide text-neutral-300 transition-colors hover:text-spidey-red"
             >
-              Learn more
+              Visit stropdeck.in
               <ArrowUpRight size={16} />
             </a>
           </div>

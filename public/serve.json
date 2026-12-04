@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/stropdeck", "destination": "https://stropdeck.in", "type": 301 },
+    { "source": "/stropdeck/:path*", "destination": "https://stropdeck.in/:path*", "type": 301 }
+  ]
+}

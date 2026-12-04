@@ -28,7 +28,6 @@ Replace `public/Nagappan_S_Resume.pdf` with the new file (keep the same filename
 
 ## Stropdeck pages
 
-`public/stropdeck/` holds the static pages for the Stropdeck app, served at `/stropdeck`, `/stropdeck/privacy`,
-`/stropdeck/terms` and `/stropdeck/delete-account`. Edit the HTML there (the source copy lives in the
-hone-ai repo under `web/stropdeck/`). The start script no longer uses `serve -s`, because the single-page
-fallback would send these addresses to the portfolio home page.
+The Stropdeck website, privacy policy and terms now live at https://stropdeck.in (source in the Stropdeck app
+repo under `website/`). `public/serve.json` permanently redirects the old `/stropdeck` addresses there, so links
+in Play Console and older app versions keep working, including `/stropdeck/app-version.json`.
