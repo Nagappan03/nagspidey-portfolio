@@ -165,6 +165,7 @@ export const clientProjects = [
 ]
 
 export const stropdeck = {
+  siteUrl: 'https://stropdeck.in',
   playUrl:
     'https://play.google.com/store/apps/details?id=com.nagspidey.hone&referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite',
   tagline:
