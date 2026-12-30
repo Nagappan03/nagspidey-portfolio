@@ -168,16 +168,18 @@ export const stropdeck = {
   siteUrl: 'https://stropdeck.in',
   playUrl:
     'https://play.google.com/store/apps/details?id=com.nagspidey.hone&referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite',
+  appStoreUrl: 'https://apps.apple.com/app/stropdeck-tech-interview-prep/id6852447302',
   tagline:
-    'A free Android app that turns real AI engineering interview topics into short flashcards, quizzes and plain-words explanations.',
+    'A free app for iPhone, iPad and Android that turns real AI engineering interview topics into short flashcards, quizzes and plain-words explanations.',
   story:
-    'Built end to end in about two and a half months as a side project, from the Supabase backend and content pipeline to the Play Store release.',
+    'Built end to end in about two and a half months as a side project, from the Supabase backend and content pipeline to the Play Store release. The iPhone and iPad app followed on the App Store in December 2026.',
   features: [
     'Flashcards with beginner to advanced levels',
     'Plain-words mode for new topics',
     'Topic quizzes and saved cards',
     'Streaks, badges and progress synced to your account',
     'New topics delivered without an app update',
+    'React, JavaScript, Java and SQL topics too, on iPhone and iPad',
   ],
   stack: ['React Native', 'Expo', 'Supabase', 'PostgreSQL', 'GitHub Actions', 'EAS'],
   card: {
