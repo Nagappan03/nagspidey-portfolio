@@ -54,7 +54,7 @@ export default function Hero() {
         className="mt-7 inline-flex items-center gap-2 rounded-full border border-spidey-red/50 bg-spidey-red/10 px-4 py-1.5 font-mono text-xs uppercase tracking-wide text-neutral-200 transition-colors hover:border-spidey-red hover:text-white"
       >
         <span className="rounded-full bg-spidey-red px-2 py-0.5 text-[10px] font-semibold text-white">New</span>
-        Stropdeck is live on Google Play
+        Stropdeck is on iOS &amp; Android
         <ArrowRight size={14} />
       </motion.a>
 

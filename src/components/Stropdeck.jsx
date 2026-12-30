@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion'
-import { ArrowUpRight, Play } from 'lucide-react'
+import { ArrowUpRight, Download, Play } from 'lucide-react'
 import { stropdeck } from '../data'
 import SectionHeading from './SectionHeading'
 
 export default function Stropdeck() {
   return (
     <section id="stropdeck" className="mx-auto max-w-6xl px-6 py-28">
-      <SectionHeading eyebrow="Now live on Google Play" title="Stropdeck™ — my Android app" />
+      <SectionHeading eyebrow="Now on the App Store and Google Play" title="Stropdeck™ — my iPhone and Android app" />
 
       <div className="grid items-center gap-12 md:grid-cols-[1.15fr_0.85fr]">
         <motion.div
@@ -46,6 +46,15 @@ export default function Stropdeck() {
               Get it on Google Play
             </a>
             <a
+              href={stropdeck.appStoreUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-sm border-2 border-spidey-blue bg-spidey-blue px-6 py-3 font-mono text-sm font-semibold uppercase tracking-wide text-white shadow-[4px_4px_0_0_#c8102e] transition-transform hover:-translate-y-0.5"
+            >
+              <Download size={16} />
+              Get it on the App Store
+            </a>
+            <a
               href={stropdeck.siteUrl}
               target="_blank"
               rel="noreferrer"
@@ -56,7 +65,7 @@ export default function Stropdeck() {
             </a>
           </div>
           <p className="mt-3 font-mono text-[11px] uppercase tracking-wide text-neutral-500">
-            Free to start · Android · Available in India
+            Free to start · iPhone, iPad and Android
           </p>
         </motion.div>
 
